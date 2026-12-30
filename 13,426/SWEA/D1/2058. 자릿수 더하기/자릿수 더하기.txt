@@ -1,0 +1,7 @@
+N = input()
+
+total = 0
+for x in N:
+    total += int(x)
+
+print(total)
